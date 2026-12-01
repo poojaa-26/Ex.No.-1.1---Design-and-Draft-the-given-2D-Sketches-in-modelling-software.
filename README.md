@@ -13,35 +13,62 @@ To sketch the given drawing with dimensions using fusion 360 tool.
   
 ## PROCEDURE
 
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
+Step 1: Set Up Workspace & Reference Axes
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198206562-68463016-3f32-4a87-aa5b-7a17dd023b31.png)
-
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198206621-6348e8a3-4bbd-4a1f-96d3-db16fbf933d9.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198206639-31c4bdb5-b13e-4106-bcf5-125c294aa03e.png)
-
-7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198206697-2e3ead2b-7d1e-436e-bc36-aa2e73c1e78e.png)
-
-![image](https://user-images.githubusercontent.com/113594316/198206721-8ad45462-2675-4be2-964f-621c8fc4490e.png)
+1. Set units to millimeters (mm) and precision to 0.00. 2. Draw a vertical center line passing through the vertical axis of symmetry. 
+3. Establish key horizontal center lines relative to a origin reference (center of the central profile): 
+* Top circle center: **65 mm** above the central axis. * Middle lower horizontal reference: **26 mm** below the central axis. 
+* Bottom circle center: **24 mm** below the middle horizontal reference (**50 mm** total below central axis). 
 
 
-## SKETCHS
-![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
+Step 2: Draw the Central Profile (Spline / Keyway Design) 
+
+1. Draw the central reference circles from the main origin: * Inner circle: **$\varnothing 40\text{ mm}$** (Radius = 20 mm). * Outer pitch circle: **$\varnothing 66\text{ mm}$** (Radius = 33 mm). 
+2. Create the internal circular cutouts: 
+* Radius: **��6����**. 
+* Position these ��6 semicircular cutouts evenly spaced (Polar Array with 6 items) centered around the central circle profile. 
+3. Trim unnecessary arcs to form the continuous internal star/spline shape.
+
+  <img width="672" height="625" alt="image" src="https://github.com/user-attachments/assets/4c437dc8-dee8-4657-8ee9-089aff9d40ce" />
+
+
+Step 3: Draw Outer Lugs & Circular Ends 
+
+1. Top Lug: 
+* At 65���� above the center, draw an inner hole of **$\varnothing 20\text{ mm}$** (��10����) and an outer boundary circle of **$\varnothing 32\text{ mm}$** (��16����). 
+2. Bottom Center Lug: 
+* At 50���� below the main center along the vertical center line, draw an inner hole of **$\varnothing 10\text{ mm}$** (��5����) and outer arc of **$\varnothing 20\text{ mm}$** (��10����).
+3. Left and Right Lower Lugs: 
+* Locate centers at horizontal distance **47����** left and right of vertical center line, and vertical distance **26����** below the main center. 
+* Left side: Inner hole radius **��7����**, outer curve radius ** ��10����**. 
+* Right side: Outer curve radius **��10����** with symmetric layout. 
+
+
+Step 4: Draw Connecting Tangent Arcs & Fillets 
+
+1. Upper Outer Curves: 
+* Connect top lug outer boundary to central profile using concave arcs of radius **��64����** on both left and right sides (using Tangent-Tangent-Radius / TTR Fillet). 
+2. Lower Outer Tangent Arcs: 
+* Draw connecting fillets between the central body and side lugs: 
+* Left side transition fillet: **��20����**. 
+* Right side transition fillet: **��10����**. 
+* Draw the bottom arc linking the bottom center lug to side lower lugs with radius **��20����**.
+
+<img width="545" height="600" alt="image" src="https://github.com/user-attachments/assets/42f5baea-c27c-4a63-b452-22583ed434fd" />
+
+Step 5: Trimming and Dimensioning 
+
+1. Use the **Trim** tool to remove all construction lines, overlapping arcs, and internal geometric entities. 2. Apply centerlines to all circular holes. 
+3. Add key dimensions as shown in the diagram ($\varnothing 20$, $\varnothing 32$, $\varnothing 40$, $\varnothing 66$, ��64 , ��20, ��10, ��7, ��6, and linear offsets 65, 26, 24, 47).
+
+
+<img width="641" height="650" alt="image" src="https://github.com/user-attachments/assets/83e8d5b2-e6ba-4b3e-8e97-83d4a3318a3b" />
+
 
 ## OUTPUT
+
+<img width="742" height="520" alt="image" src="https://github.com/user-attachments/assets/41b1698c-a1ae-4663-8881-4ae63f308238" />
 
 
 ## RESULT
