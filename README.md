@@ -1,4 +1,4 @@
-# Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
+7# Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
 
 ## AIM
 
@@ -67,6 +67,9 @@ Step 5: Trimming and Dimensioning
 
 
 ## OUTPUT
+
+
+<img width="662" height="612" alt="image" src="https://github.com/user-attachments/assets/dd2028ea-c115-4f12-90ff-1e7ba77d3b5c" />
 
 <img width="742" height="520" alt="image" src="https://github.com/user-attachments/assets/41b1698c-a1ae-4663-8881-4ae63f308238" />
 
